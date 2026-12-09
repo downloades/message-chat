@@ -1,0 +1,23 @@
+[Unit]
+Description=Telegram School & Life Info Bot Service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+# VPS 서버의 실제 구동 환경 디렉토리에 맞게 변경하십시오.
+WorkingDirectory=/home/ubuntu/message-chat
+ExecStart=/home/ubuntu/message-chat/venv/bin/python main.py
+
+# 장애 발생 시 자동 재기동 설정
+Restart=always
+RestartSec=10
+
+# 로그 설정
+StandardOutput=syslog
+StandardError=syslog
+SyslogIdentifier=school-bot
+
+[Install]
+WantedBy=multi-user.target
