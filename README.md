@@ -12,6 +12,8 @@
 
 ### 1. Overview & Key Features
 
+> **Language & Localization:** This system is built natively in **Korean (`ko-KR`)** — all Telegram bot UI menus, ReplyKeyboards, inline buttons, formatted messages, runtime logs, and source code comments/docstrings are written in Korean and tailored for South Korean public APIs (KMA, AirKorea, NEIS, and TAGO).
+
 | Feature | Data Source / Module | Description |
 | :--- | :--- | :--- |
 | **🌤 Weather Forecast** | KMA Short-Term Forecast (`app/services/kma.py`) | Converts WGS84 GPS coordinates to KMA grid `(nx, ny)` (`app/utils/weather_grid.py`), shows min/max temperatures, hourly sky/precipitation icons, and umbrella alerts. |
@@ -240,6 +242,8 @@ sudo systemctl status school-bot
 ## 🇰🇷 한국어 문서 (Korean Documentation)
 
 ### 1. 프로젝트 개요 및 주요 기능
+
+> **시스템 언어:** 이 시스템은 **한국어(`ko-KR`) 기반**으로 개발되었습니다. 모든 텔레그램 봇 UI 메뉴, 키보드 버튼, 인라인 버튼, 응답 메시지, 실행 로그 및 소스 코드 주석·독스트링이 한국어로 작성되어 있으며, 대한민국 공공 API(기상청·에어코리아·NEIS·TAGO)에 최적화되어 있습니다.
 
 `message-chat`은 Python과 `python-telegram-bot` 기반으로 제작된 **개인용 한국 학교·생활 정보 올인원 텔레그램 봇**입니다.  
 기상청 날씨, 에어코리아 대기질, 나이스(NEIS) 시간표·급식·학사일정, 국토교통부(TAGO) 실시간 버스 도착 및 정거장별 추적 알림, 그리고 자동 아침/저녁 브리핑까지 하나의 텔레그램 채팅방에서 제공합니다.
